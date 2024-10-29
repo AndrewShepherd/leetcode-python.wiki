@@ -6,6 +6,6 @@ An important skill is to:
 
 ## Problems
 
-- [3337 Total Characters in String After Transformations II](Problem 3337: Total Characters in String After Transformations II)
+- [Total Characters in String After Transformations II](Problem_3337)
 
 
