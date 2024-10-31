@@ -5,10 +5,12 @@ This will talk about various programming concepts and algorithms and link them t
 - [Matrix](Matrix)
 - [Geometry](Geometry)
 - [Segment Tree](Segment-Tree)
+- [Dynamic Programming](Dynamic-Programming)
 
 
 ## Questions
 
+- [2463. Minimum Total Distance Travelled](Problem-2463)
 - [3235. Check if the Rectangle Corner Is Reachable](Problem_3235)
 - [3244. Shortest Distance After Road Addition Queries II](Problem-3244)
 - [3337. Total Characters in String After Transformations II](Problem_3337)
