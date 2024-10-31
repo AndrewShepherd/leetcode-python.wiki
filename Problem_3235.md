@@ -2,7 +2,7 @@
 
 [Leetcode Page](https://leetcode.com/problems/check-if-the-rectangle-corner-is-reachable/description/)
 
-The hard part of this problem is checking if two circle overlap, and the overlapping area is with a rectangle.
+The hard part of this problem is checking if two circle overlap, and if the overlapping area falls within a rectangle.
 
 ## See Also
 
