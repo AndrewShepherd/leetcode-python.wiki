@@ -4,6 +4,7 @@ This will talk about various programming concepts and algorithms and link them t
 
 - [Matrix](Matrix)
 - [Geometry](Geometry)
+- [Segment Tree](Segment-Tree)
 
 
 ## Questions
