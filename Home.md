@@ -8,4 +8,4 @@ This will talk about various programming concepts and algorithms and link them t
 ## Questions
 
 - [3235. Check if the Rectangle Corner Is Reachable](Problem_3235)
-- [Problem 3337](Problem_3337)
+- [3337. Total Characters in String After Transformations II](Problem_3337)
