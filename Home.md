@@ -6,6 +6,7 @@ This will talk about various programming concepts and algorithms and link them t
 - [Geometry](Geometry)
 - [Segment Tree](Segment-Tree)
 - [Dynamic Programming](Dynamic-Programming)
+- [Combinatorics](Combinatorics)
 
 
 ## Questions
@@ -14,3 +15,4 @@ This will talk about various programming concepts and algorithms and link them t
 - [3235. Check if the Rectangle Corner Is Reachable](Problem_3235)
 - [3244. Shortest Distance After Road Addition Queries II](Problem-3244)
 - [3337. Total Characters in String After Transformations II](Problem_3337)
+- [3343. Count Number of Balanced Permutations](Problem-3443)
