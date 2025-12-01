@@ -1,12 +1,13 @@
 This will talk about various programming concepts and algorithms and link them to the questions.
 
-## Concepts
+## Concepts / Algorithms
 
 - [Matrix](Matrix)
 - [Geometry](Geometry)
 - [Segment Tree](Segment-Tree)
 - [Dynamic Programming](Dynamic-Programming)
 - [Combinatorics](Combinatorics)
+- [Sum over Subsets](Sum-Over-Subsets)
 
 
 ## Questions
