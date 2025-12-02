@@ -17,3 +17,4 @@ This will talk about various programming concepts and algorithms and link them t
 - [3244. Shortest Distance After Road Addition Queries II](Problem-3244)
 - [3337. Total Characters in String After Transformations II](Problem_3337)
 - [3343. Count Number of Balanced Permutations](Problem-3443)
+- [3757 - Number of Effective Subsequences](Problem-3757)
