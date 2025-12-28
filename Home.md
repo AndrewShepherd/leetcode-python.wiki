@@ -8,6 +8,7 @@ This will talk about various programming concepts and algorithms and link them t
 - [Dynamic Programming](Dynamic-Programming)
 - [Combinatorics](Combinatorics)
 - [Sum over Subsets](Sum-Over-Subsets)
+- [Modular Arithmetic](Modular-Arithmetic)
 
 
 ## Questions
@@ -18,3 +19,4 @@ This will talk about various programming concepts and algorithms and link them t
 - [3337. Total Characters in String After Transformations II](Problem_3337)
 - [3343. Count Number of Balanced Permutations](Problem-3443)
 - [3757 - Number of Effective Subsequences](Problem-3757)
+- [3790. Smallest All-Ones Multiples](Problem-3790)
