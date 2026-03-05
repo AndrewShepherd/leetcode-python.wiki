@@ -21,3 +21,4 @@ This will talk about various programming concepts and algorithms and link them t
 - [3343. Count Number of Balanced Permutations](Problem-3443)
 - [3757 - Number of Effective Subsequences](Problem-3757)
 - [3790. Smallest All-Ones Multiples](Problem-3790)
+- [3859. Count Subarrays With K Distinct Integers](Problem-3859)
