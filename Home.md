@@ -22,3 +22,4 @@ This will talk about various programming concepts and algorithms and link them t
 - [3757 - Number of Effective Subsequences](Problem-3757)
 - [3790. Smallest All-Ones Multiples](Problem-3790)
 - [3859. Count Subarrays With K Distinct Integers](Problem-3859)
+- [4013 - Count Subarrays with Even Odd Ratio](Problem-4013) I could not solve this one!
